@@ -1,0 +1,8 @@
+organisers/
+runs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+sft_train.jsonl
+data/

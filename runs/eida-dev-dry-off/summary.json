@@ -1,0 +1,15 @@
+{
+  "tasks": 240,
+  "right_first_time": 0.3083,
+  "mean_correction_rounds": 4.15,
+  "unresolved": 166,
+  "escalation_cases_first_time": 0.8043,
+  "run": "eida-dev-dry-off",
+  "split": "dev",
+  "drafter": "drafter:draft",
+  "maya_arm": "off",
+  "wall_clock_hours": 0.0012,
+  "gpu": "none",
+  "gpu_hours": 0.0,
+  "machine": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43"
+}

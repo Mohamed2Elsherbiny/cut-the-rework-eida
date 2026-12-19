@@ -1,0 +1,127 @@
+{
+  "schema": "eida.ablation.v1",
+  "split": "dev",
+  "arm": "off",
+  "task_ids": [
+    "D037-T014",
+    "D043-T024"
+  ],
+  "base_url": "http://localhost:11434/v1",
+  "model": "qwen2.5:1.5b",
+  "started_at": "2026-12-18T17:00:39Z",
+  "conditions": {
+    "baseline": {
+      "condition": "baseline",
+      "overrides": {
+        "max_total_model_calls": 2
+      },
+      "tasks": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "outcome_sources": {
+        "repaired": 2
+      },
+      "model_valid_n": 2,
+      "model_valid_correct": 0,
+      "fallback_n": 0,
+      "fallback_correct": 0,
+      "mean_model_calls": 2.0,
+      "total_tokens": 6587,
+      "mean_tokens": 3293.5,
+      "mean_latency_ms": 40438.69,
+      "parse_failures": 2,
+      "verification_detected": 2,
+      "verification_rejected": 2,
+      "verification_recovered": 0,
+      "consistency_status": {
+        "fail": 2
+      },
+      "wall_seconds": 80.89,
+      "config_model": "qwen2.5:1.5b",
+      "config_base_url": "http://localhost:11434/v1",
+      "provenance_path": "runs/eida-ablation-qwen15-arm-off/provenance/baseline.jsonl",
+      "rows": [
+        {
+          "task_id": "D037-T014",
+          "desk_id": "D037",
+          "family": "civilian",
+          "plan": {
+            "assigned": [
+              "D037-P09"
+            ],
+            "approver": "team_lead",
+            "escalate": false
+          },
+          "answer": {
+            "assigned": [
+              "D037-P10"
+            ],
+            "approver": "team_lead",
+            "escalate": false
+          },
+          "correct": false,
+          "reviewer_notes": [
+            "A plan where D037-P09 must be consulted first is signed off by desk_manager, not team_lead."
+          ],
+          "wall_ms": 35059.532,
+          "escalated_answer": false,
+          "outcome_source": "repaired",
+          "model_calls": 2,
+          "tokens": 3269,
+          "latency_ms": 35056.751,
+          "parse_failures": 1,
+          "verification_detected": true,
+          "verification_rejected": true,
+          "verification_recovered": false,
+          "consistency_status": "fail",
+          "inferred_preference": "highest_grade",
+          "sufficient": true,
+          "fallback_reason": null
+        },
+        {
+          "task_id": "D043-T024",
+          "desk_id": "D043",
+          "family": "defence",
+          "plan": {
+            "assigned": [
+              "D043-P02",
+              "D043-P05",
+              "D043-P10"
+            ],
+            "approver": "head_of_unit",
+            "escalate": false
+          },
+          "answer": {
+            "assigned": [
+              "D043-P02",
+              "D043-P13",
+              "D043-P14"
+            ],
+            "approver": "desk_manager",
+            "escalate": false
+          },
+          "correct": false,
+          "reviewer_notes": [
+            "Valid under the written rules, but not who this desk would pick. Look at how it filled similar shifts before."
+          ],
+          "wall_ms": 45823.585,
+          "escalated_answer": false,
+          "outcome_source": "repaired",
+          "model_calls": 2,
+          "tokens": 3318,
+          "latency_ms": 45820.622,
+          "parse_failures": 1,
+          "verification_detected": true,
+          "verification_rejected": true,
+          "verification_recovered": false,
+          "consistency_status": "fail",
+          "inferred_preference": "most_rested",
+          "sufficient": true,
+          "fallback_reason": null
+        }
+      ]
+    }
+  },
+  "updated_at": "2026-12-18T17:02:00Z",
+  "completed_at": "2026-12-18T17:02:00Z"
+}

@@ -1,0 +1,9 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "licence": "Apache-2.0",
+  "params_b": 1.5,
+  "gpu": "none",
+  "train_gpu_hours": 0.0,
+  "eval_gpu_hours": 0.0,
+  "tokens_per_plan": 3316
+}
