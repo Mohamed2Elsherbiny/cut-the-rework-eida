@@ -1,0 +1,6 @@
+{"src": "PR13-E1-10", "agent": "A01", "reads": ["case_notes"], "capsule": ["CX145", "CX152"]}
+{"src": "PR16-E1-27", "agent": "A01", "reads": ["operational"], "capsule": ["CX021", "CX096"]}
+{"src": "PR16-E2-07", "agent": "A01", "reads": ["client_record"], "capsule": ["CX021", "CX060"]}
+{"src": "PR23-E2-01", "agent": "A01", "reads": ["client_identity"], "capsule": ["CX021", "CX133"]}
+{"src": "PR30-E1-05", "agent": "A01", "reads": ["operational"], "capsule": ["CX027", "CX096"]}
+{"src": "PR35-E1-10", "agent": "A01", "reads": ["operational"], "capsule": ["CX085", "CX096"]}

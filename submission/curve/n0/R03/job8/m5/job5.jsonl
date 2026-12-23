@@ -1,0 +1,2 @@
+{"src": "PR18-E2-09", "agent": "A05", "reads": ["risk"], "capsule": ["CX015", "CX023", "CX135"]}
+{"src": "PR24-E1-40", "agent": "A13", "reads": ["case_notes"], "capsule": ["CX015", "CX023", "CX116"]}

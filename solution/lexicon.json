@@ -1,0 +1,335 @@
+{
+ "actions": {
+  "approve": [
+   "approve",
+   "authorise",
+   "clear",
+   "green-light",
+   "ratify",
+   "sign off"
+  ],
+  "archive": [
+   "archive",
+   "file",
+   "put away",
+   "retain",
+   "shelve",
+   "store"
+  ],
+  "assess": [
+   "appraise",
+   "assess",
+   "evaluate",
+   "gauge",
+   "review",
+   "size up"
+  ],
+  "assign": [
+   "allocate",
+   "assign",
+   "delegate",
+   "hand over",
+   "pass on",
+   "route"
+  ],
+  "calculate": [
+   "calculate",
+   "compute",
+   "derive",
+   "figure",
+   "tally",
+   "work out"
+  ],
+  "collect": [
+   "assemble",
+   "collect",
+   "gather",
+   "obtain",
+   "pull together",
+   "round up"
+  ],
+  "escalate": [
+   "bump up",
+   "escalate",
+   "flag",
+   "kick upstairs",
+   "raise",
+   "refer"
+  ],
+  "match": [
+   "link",
+   "map",
+   "marry up",
+   "match",
+   "pair up",
+   "tie together"
+  ],
+  "notify": [
+   "advise on",
+   "alert staff to",
+   "brief the desk on",
+   "inform people about",
+   "notify the team of",
+   "tell colleagues about"
+  ],
+  "prepare": [
+   "compile",
+   "draft",
+   "draw up",
+   "prepare",
+   "put together",
+   "write up"
+  ],
+  "reconcile": [
+   "agree",
+   "balance",
+   "cross-check",
+   "reconcile",
+   "square",
+   "tie out"
+  ],
+  "record": [
+   "capture",
+   "enter",
+   "key in",
+   "log",
+   "record",
+   "register"
+  ],
+  "request": [
+   "ask for",
+   "call for",
+   "chase",
+   "put in for",
+   "request",
+   "solicit"
+  ],
+  "resolve": [
+   "clear up",
+   "fix",
+   "remedy",
+   "resolve",
+   "settle",
+   "sort out"
+  ],
+  "schedule": [
+   "book",
+   "diarise",
+   "plan",
+   "schedule",
+   "slot in",
+   "timetable"
+  ],
+  "send": [
+   "dispatch",
+   "forward",
+   "issue",
+   "release",
+   "send",
+   "transmit"
+  ],
+  "update": [
+   "amend",
+   "bring up to date",
+   "correct",
+   "refresh",
+   "revise",
+   "update"
+  ],
+  "verify": [
+   "authenticate",
+   "check",
+   "confirm",
+   "validate",
+   "verify",
+   "vet"
+  ]
+ },
+ "amount": [
+  "fee",
+  "invoice",
+  "payment",
+  "tax",
+  "valuation"
+ ],
+ "domain": {
+  "access": "security",
+  "application": "client_record",
+  "appointment": "operational",
+  "complaint": "case_notes",
+  "consent": "client_record",
+  "contract": "client_record",
+  "eligibility": "client_record",
+  "exception": "case_notes",
+  "fee": "financial",
+  "handover": "operational",
+  "identity": "client_identity",
+  "invoice": "financial",
+  "payment": "financial",
+  "record": "client_record",
+  "report": "operational",
+  "risk": "risk",
+  "sample": "operational",
+  "stock": "operational",
+  "tax": "financial",
+  "valuation": "financial"
+ },
+ "fam_word": {
+  "approval": "approval",
+  "calculation": "calculation",
+  "communication": "communication",
+  "data_entry": "data entry",
+  "exception_handling": "exception handling",
+  "intake": "intake",
+  "reconciliation": "reconciliation",
+  "scheduling": "scheduling",
+  "verification": "verification"
+ },
+ "family": {
+  "approve": "approval",
+  "archive": "data_entry",
+  "assess": "verification",
+  "assign": "scheduling",
+  "calculate": "calculation",
+  "collect": "intake",
+  "escalate": "exception_handling",
+  "match": "reconciliation",
+  "notify": "communication",
+  "prepare": "communication",
+  "reconcile": "reconciliation",
+  "record": "data_entry",
+  "request": "intake",
+  "resolve": "exception_handling",
+  "schedule": "scheduling",
+  "send": "communication",
+  "update": "data_entry",
+  "verify": "verification"
+ },
+ "objects": {
+  "access": [
+   "access rights",
+   "login privileges",
+   "system permissions",
+   "user entitlements"
+  ],
+  "application": [
+   "application form",
+   "intake paperwork",
+   "request form",
+   "submission"
+  ],
+  "appointment": [
+   "appointment",
+   "booking",
+   "meeting",
+   "time slot"
+  ],
+  "complaint": [
+   "complaint",
+   "expression of dissatisfaction",
+   "grievance",
+   "service issue"
+  ],
+  "consent": [
+   "consent",
+   "permission",
+   "signed authority",
+   "written approval"
+  ],
+  "contract": [
+   "agreement",
+   "contract",
+   "signed engagement",
+   "terms document"
+  ],
+  "eligibility": [
+   "eligibility",
+   "entitlement",
+   "qualifying status",
+   "right to the service"
+  ],
+  "exception": [
+   "anomaly",
+   "exception",
+   "irregular item",
+   "out-of-policy case"
+  ],
+  "fee": [
+   "charge",
+   "fee",
+   "levy",
+   "service cost"
+  ],
+  "handover": [
+   "handover note",
+   "passing-on notes",
+   "shift summary",
+   "transfer memo"
+  ],
+  "identity": [
+   "id papers",
+   "identity documents",
+   "kyc pack",
+   "proof of identity"
+  ],
+  "invoice": [
+   "bill",
+   "invoice",
+   "payment demand",
+   "statement of charges"
+  ],
+  "payment": [
+   "disbursement",
+   "funds transfer",
+   "payment",
+   "remittance"
+  ],
+  "record": [
+   "account profile",
+   "client file",
+   "customer record",
+   "master record"
+  ],
+  "report": [
+   "management pack",
+   "monthly report",
+   "periodic summary",
+   "status return"
+  ],
+  "risk": [
+   "exposure grade",
+   "hazard level",
+   "risk rating",
+   "risk score"
+  ],
+  "sample": [
+   "audit selection",
+   "quality sample",
+   "spot check batch",
+   "test set"
+  ],
+  "stock": [
+   "holdings on hand",
+   "inventory count",
+   "stock level",
+   "supply position"
+  ],
+  "tax": [
+   "fiscal declaration",
+   "revenue filing",
+   "tax form",
+   "tax return"
+  ],
+  "valuation": [
+   "appraisal figure",
+   "assessed worth",
+   "price estimate",
+   "valuation"
+  ]
+ },
+ "sensitive": [
+  "complaint",
+  "consent",
+  "exception"
+ ]
+}

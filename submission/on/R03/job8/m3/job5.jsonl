@@ -1,0 +1,21 @@
+{"src": "PR06-E2-04", "agent": "A05", "reads": ["client_record"], "capsule": ["CX015", "CX023", "CX130", "CX142"]}
+{"src": "PR07-E1-02", "agent": "A05", "reads": ["financial"], "capsule": ["CX050", "CX063"]}
+{"src": "PR07-E1-08", "agent": "A05", "reads": ["financial"], "capsule": ["CX050", "CX089"]}
+{"src": "PR09-E2-06", "agent": "A05", "reads": ["operational"], "capsule": ["CX096", "CX122"]}
+{"src": "PR10-E1-14", "agent": "A05", "reads": ["financial"], "capsule": ["CX021", "CX050"]}
+{"src": "PR11-E1-08", "agent": "A05", "reads": ["client_record"], "capsule": ["CX122", "CX130"]}
+{"src": "PR14-E1-10", "agent": "A05", "reads": ["operational"], "capsule": ["CX063", "CX096", "CX099"]}
+{"src": "PR17-E1-10", "agent": "A05", "reads": ["security"], "capsule": ["CX084", "CX103"]}
+{"src": "PR17-E1-14", "agent": "A05", "reads": ["client_record"], "capsule": ["CX084", "CX130"]}
+{"src": "PR20-E1-06", "agent": "A05", "reads": ["financial"], "capsule": ["CX021", "CX050"]}
+{"src": "PR24-E1-01", "agent": "A05", "reads": ["client_identity"], "capsule": ["CX013", "CX023"]}
+{"src": "PR24-E1-03", "agent": "A05", "reads": ["operational"], "capsule": ["CX023", "CX096"]}
+{"src": "PR24-E1-13", "agent": "A05", "reads": ["client_record"], "capsule": ["CX023", "CX130"]}
+{"src": "PR24-E1-18", "agent": "A05", "reads": ["client_record"], "capsule": ["CX023", "CX130"]}
+{"src": "PR24-E1-30", "agent": "A05", "reads": ["client_record"], "capsule": ["CX023", "CX130"]}
+{"src": "PR24-E1-34", "agent": "A05", "reads": ["client_identity"], "capsule": ["CX013", "CX023"]}
+{"src": "PR25-E1-01", "agent": "A05", "reads": ["financial"], "capsule": ["CX021", "CX050"]}
+{"src": "PR32-E1-07", "agent": "A05", "reads": ["financial"], "capsule": ["CX021", "CX050"]}
+{"src": "PR33-E1-05", "agent": "A05", "reads": ["operational"], "capsule": ["CX084", "CX096"]}
+{"src": "PR35-E3-09", "agent": "A05", "reads": ["case_notes"], "capsule": ["CX023", "CX116"]}
+{"src": "PR37-E1-11", "agent": "A05", "reads": ["client_identity"], "capsule": ["CX013", "CX021"]}

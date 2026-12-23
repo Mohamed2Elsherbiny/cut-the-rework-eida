@@ -1,7 +1,6 @@
 {
-  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
-  "adapter": null,
-  "drafter": "drafter:draft",
-  "history": 2,
-  "maya": "full"
+  "method": "scaffolded",
+  "models": [],
+  "generic_tools": [],
+  "note": "Fully deterministic Python solver. No model inference at submission time. Reads approved context files (approved_job1-6.jsonl, corrections.jsonl, sponsor_history.jsonl) to replicate approver preferences. Zero GPU usage, zero tokens per run."
 }

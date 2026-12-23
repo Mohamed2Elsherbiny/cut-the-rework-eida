@@ -1,0 +1,3 @@
+{"src": "PR14-E1-05", "agent": "A04", "reads": ["case_notes"], "capsule": ["CX007", "CX018"]}
+{"src": "PR14-E1-06", "agent": "A05", "reads": ["operational"], "capsule": ["CX018", "CX061"]}
+{"src": "PR46-E1-10", "agent": "A04", "reads": ["operational"], "capsule": ["CX018", "CX061"]}
